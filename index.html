@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Pierpaolo Massari — Game Designer & UX/UI Designer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Pierpaolo Massari, Game Designer and UX/UI Designer crafting playful, intuitive, and accessible player experiences." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- System UI stack for performance; swap with your preferred webfont if needed -->
+  <link rel="stylesheet" href="styles.css" />
+  <meta property="og:title" content="Pierpaolo Massari — Game Designer & UX/UI Designer" />
+  <meta property="og:description" content="Designing game systems, flows, and UI that feel great to play." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+</head>
+<body>
+  <a class="skiplink" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top" role="banner">
+    <nav class="nav" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Go to top">
+        <span class="brand__logo" aria-hidden="true">▶</span>
+        <span class="brand__text">Pierpaolo<span class="accent">.games</span></span>
+      </a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="nav__menu">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#ux">UX Case Studies</a></li>
+        <li><a href="#skills">Skills & Tools</a></li>
+        <li><a href="#about">About</a></li>
+        <li class="nav__cv"><a href="docs/resume.pdf" target="_blank" rel="noopener">CV</a></li>
+        <li><button id="themeToggle" class="btn-ghost" aria-pressed="false" aria-label="Toggle theme">☾</button></li>
+      </ul>
+    </nav>
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="bg fx-grid"></div>
+      <div class="hero__content">
+        <h1 id="hero-title" class="glitch" data-text="Designing Play.">
+          Designing <span class="gradient">Play</span>.
+        </h1>
+        <p class="lead">
+          I’m <strong>Pierpaolo Massari</strong>, a <em>Game Designer</em> & <em>UX/UI Designer</em> crafting
+          playful systems, readable interfaces, and onboarding flows that make players feel <em>smart</em>.
+        </p>
+        <div class="hero__cta">
+          <a class="btn-primary" href="#projects">See Projects</a>
+          <a class="btn-secondary" href="#contact">Let’s Collaborate</a>
+        </div>
+        <div class="hero__meta">
+          <span>Level Design • Game UX • Interaction • Accessibility</span>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">PRESS START ⎯ ⎯ ⎯</div>
+    </section>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- Featured Projects (Games) -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="section__head">
+        <h2 id="projects-title">Featured <span class="accent">Projects</span></h2>
+        <p class="section__kicker">Systems, combat beats, UI flows, and moment-to-moment game feel.</p>
+      </div>
+      <div class="grid cards" data-section="games" id="gamesGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- UX Case Studies -->
+    <section id="ux" class="section" aria-labelledby="ux-title">
+      <div class="section__head">
+        <h2 id="ux-title">UX <span class="accent">Case Studies</span></h2>
+        <p class="section__kicker">From onboarding to HUD readability and accessibility.</p>
+      </div>
+      <div class="grid cards" data-section="ux" id="uxGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- Skills & Tools -->
+    <section id="skills" class="section" aria-labelledby="skills-title">
+      <div class="section__head">
+        <h2 id="skills-title">Skills & <span class="accent">Tools</span></h2>
+      </div>
+      <ul class="skills">
+        <li><strong>Game Design:</strong> Systems, Level Design, Progression, Economy</li>
+        <li><strong>UX/UI:</strong> Flows, Wireframes, HUD, Sign & Feedback, Accessibility</li>
+        <li><strong>Engines:</strong> Unity, Unreal</li>
+        <li><strong>Tools:</strong> Figma, Adobe Suite, Notion, Jira, Git</li>
+        <li><strong>Tech:</strong> C#, Blueprints, Scripting for tools & pipelines</li>
+      </ul>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="section__head">
+        <h2 id="about-title">About <span class="accent">Me</span></h2>
+      </div>
+      <article class="about">
+        <img src="assets/portrait.jpg" alt="Portrait of Pierpaolo" class="about__img" />
+        <div class="about__text">
+          <h3>Player-first design</h3>
+          <p>
+            I design <em>readable</em>, <em>responsive</em>, and <em>rewarding</em> experiences.
+            My background blends Game Design and UX so that onboarding, sign & feedback, and navigation
+            are tightly woven into the game’s core loop.
+          </p>
+          <p>
+            Recently, I’ve been exploring <strong>LD blockouts</strong>, dynamic HUDs,
+            and <strong>accessibility-first</strong> flows. I collaborate with engineering and art to
+            validate designs quickly through <abbr title="User Research">UR</abbr> and iteration.
+          </p>
+          <ul class="about__facts">
+            <li>Based in Lombardy, working across EU time zones</li>
+            <li>Master’s in Game Design (in progress)</li>
+            <li>Learning Japanese (aiming JLPT N2)</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="section__head">
+        <h2 id="contact-title">Let’s <span class="accent">Talk</span></h2>
+      </div>
+      <div class="contact">
+        <p>Collab, freelance, or full-time opportunities — happy to chat!</p>
+        <div class="contact__cta">
+          <a class="btn-primary" href="mailto:hello@pierpaolo.games">hello@pierpaolo.games</a>
+          <a class="btn-secondary" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn-secondary" href="https://itch.io" target="_blank" rel="noopener">itch.io</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <p>© <span id="year"></span> Pierpaolo Massari · <a href="docs/resume.pdf" target="_blank" rel="noopener">CV</a> · <a href="#top">Back to top</a></p>
+  </footer>
+
+  <!-- Modal for project details -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__inner" role="document">
+      <button class="modal__close" aria-label="Close modal">✕</button>
+      <div class="modal__content">
+        <h3 id="modalTitle"></h3>
+        <p id="modalSubtitle" class="muted"></p>
+        <img id="modalImage" alt="" />
+        <div id="modalBody" class="modal__body"></div>
+        <div class="modal__actions">
+          <a id="modalLink" class="btn-primary" href="#" target="_blank" rel="noopener">Open case study</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
